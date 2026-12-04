@@ -52,7 +52,7 @@
     "postcss-loader": "^8.2.0",
     "react": "^18.0.2",
     "react-dom": "^18.0.2",
-    "react-router": "^6.3.0",
+    "react-router": "^7.18.5",
     "react-router-dom": "^6.3.0",
     "shadcn": "^4.16.0",
     "tailwindcss": "^4.1.18",
